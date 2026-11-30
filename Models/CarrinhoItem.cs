@@ -1,4 +1,5 @@
-﻿namespace ShopeeMVC.Models
+
+namespace ShopeeMVC.Models
 {
     public class CarrinhoItem
     {
