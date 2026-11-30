@@ -1,5 +1,6 @@
-// Alterado localmente no CMD
 
+//ola
+>>>>>>> e0c914b2fd27bc50ffe00254f635fc77715165ef
 namespace ShopeeMVC.Models
 {
     public class CarrinhoItem
